@@ -1,0 +1,44 @@
+1ST TERMINAL RUNNING COMMAND
+
+cd "e:\Antigravity demo\backend"
+
+
+pip install -r requirements.txt
+
+(the above pip... command is run only once , if it is already installed don't need to run)
+
+python app.py
+
+
+
+BEFORE RUN 2ND TERMINAL , OPEN
+ 
+If you prefer using PowerShell or the terminal built into VS Code, you can tell Windows to allow scripts like npm to run.
+
+Click the Windows Start Menu, search for PowerShell, right-click it, and select "Run as Administrator".
+
+Run this exact command:
+powershell
+
+========================
+
+Set-ExecutionPolicy RemoteSigned
+
+=========================
+It will ask you if you want to change the execution policy. Type Y and press Enter.
+Close that Administrator window. You can now go back to your regular terminal, navigate to the frontend folder, and run npm install and npm run dev successfully!
+
+
+
+
+2ND  TERMINAL RUNNING COMMAND
+
+cd "e:\Antigravity demo\frontend"
+
+npm install
+
+(the above "npm install" command is run only once , if it is already installed don't need to run)
+
+npm run dev
+
+
